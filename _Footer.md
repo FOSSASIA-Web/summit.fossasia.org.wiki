@@ -1,0 +1,1 @@
+[FOSSASIA Summit](https://summit.fossasia.org) | [OpnTec](https://opntec.com) | [FOSSASIA](https://fossasia.org)
